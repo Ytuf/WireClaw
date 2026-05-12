@@ -153,4 +153,4 @@ The `{device_name}.capabilities` response includes a `hal` field showing availab
 }
 ```
 
-`dac` is `false` because ESP32-C6, S3, and C3 have no DAC peripheral. Requesting `hal.dac.*` returns an error.
+`dac` is `false` because ESP32-C6, S3, C3, and C5 have no DAC peripheral. Requesting `hal.dac.*` returns an error.

@@ -69,7 +69,7 @@ static void configDefaults() {
 }
 
 /*============================================================================
- * LED Helpers (RGB on C6/S3/C3, on/off fallback on classic ESP32)
+ * LED Helpers (RGB on C6/S3/C3/C5, on/off fallback on classic ESP32)
  *============================================================================*/
 
 static uint8_t ledBrightness = LED_BRIGHTNESS;

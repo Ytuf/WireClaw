@@ -142,8 +142,9 @@ Only one serial_text device is allowed (one spare UART). UART0 is reserved for U
 | ESP32-C6 | GPIO 4 | GPIO 5 |
 | ESP32-S3 | GPIO 19 | GPIO 20 |
 | ESP32-C3 | GPIO 4 | GPIO 5 |
+| ESP32-C5 | GPIO 12 | GPIO 11 |
 
-Pins are fixed per chip - no configuration needed. Connect your serial device's TX to the RX pin and vice versa. Don't forget a common ground.
+Pins are fixed per chip - no configuration needed. Connect your serial device's TX to the RX pin and vice versa. Don't forget a common ground. The C5 defaults target a custom WiLi carrier board where the master MCU sits on the C5's UART1 (RTS=GPIO 3, CTS=GPIO 2 are wired but unused by WireClaw); on a stock C5-DevKitC-1 you can route any free GPIOs via `include/devices.h`.
 
 #### Registration
 

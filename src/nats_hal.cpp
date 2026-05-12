@@ -207,7 +207,7 @@ static void halPwm(nats_client_t *client, const nats_msg_t *msg,
 }
 
 /*============================================================================
- * Handler: dac — not available on C6/S3/C3
+ * Handler: dac — not available on C6/S3/C3/C5
  *============================================================================*/
 
 static void halDac(nats_client_t *client, const nats_msg_t *msg,

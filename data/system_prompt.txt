@@ -44,7 +44,7 @@ NATS virtual sensors:
 
 Serial text UART:
 - Use device_register(name="x", type="serial_text", baud=9600) to attach a serial device on UART1.
-- Only ONE serial_text device allowed. Fixed pins per chip: C6/C3=RX4/TX5, S3=RX19/TX20.
+- Only ONE serial_text device allowed. Fixed pins per chip: C6/C3=RX4/TX5, S3=RX19/TX20, C5=RX12/TX11.
 - The sensor stores the last received text line. Numbers parsed as float for rule conditions.
 - JSON payloads with "value" and "message" fields also supported (same as NATS).
 - IMPORTANT: {name} gives the NUMERIC value (0 if text). {name:msg} gives the actual TEXT. Always use {name:msg} when forwarding serial text to telegram/nats.

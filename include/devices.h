@@ -131,6 +131,12 @@ void parseNatsPayload(const uint8_t *data, size_t len,
 #elif defined(CONFIG_IDF_TARGET_ESP32C3)
 #define SERIAL_TEXT_RX  4
 #define SERIAL_TEXT_TX  5
+#elif defined(CONFIG_IDF_TARGET_ESP32C5)
+/* C5 default targets the WiLi custom board: slave-side pins paired with the
+ * master MCU on UART1. RTS=GPIO3 / CTS=GPIO2 are wired on the board but not
+ * currently exercised by WireClaw (Serial1.begin has no hwflow option here). */
+#define SERIAL_TEXT_RX  12
+#define SERIAL_TEXT_TX  11
 #else
 #define SERIAL_TEXT_RX  16
 #define SERIAL_TEXT_TX  17
